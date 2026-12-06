@@ -53,7 +53,7 @@ export default function App() {
   }, []);
 
   return (
-    <div className="min-h-screen bg-[#FAF8F5] text-[#292522]">
+    <div className="min-h-screen w-full overflow-x-clip bg-[#FAF8F5] text-[#292522]">
       <a
         href="#conteudo-principal"
         className="sr-only focus:not-sr-only focus:fixed focus:left-4 focus:top-4 focus:z-50 focus:rounded-full focus:bg-[#292522] focus:px-4 focus:py-2 focus:text-xs focus:uppercase focus:tracking-[0.14em] focus:text-[#FAF8F5]"
@@ -63,7 +63,7 @@ export default function App() {
 
       <Header onOpenBooking={handleOpenBooking} />
 
-      <main id="conteudo-principal">
+      <main id="conteudo-principal" className="w-full overflow-x-clip">
         <CinematicHero
           onOpenBooking={handleOpenBooking}
           heroVideoSrc={customHeroVideoUrl}

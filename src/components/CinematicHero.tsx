@@ -143,7 +143,7 @@ export function CinematicHero({
               Formiga — MG · Desde 2018
             </p>
 
-            <h1 className="mt-4 font-display text-[clamp(2.5rem,4.7vw,4.35rem)] font-normal uppercase leading-[0.98] tracking-[-0.015em] text-[#292522]">
+            <h1 className="mt-4 font-display text-[clamp(2.15rem,4.7vw,4.35rem)] font-normal uppercase leading-[0.98] tracking-[-0.015em] text-[#292522]">
               <span className="block overflow-hidden">
                 <span data-hero-line className="block">
                   A delicadeza

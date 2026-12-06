@@ -63,7 +63,7 @@ export function Location({ onOpenBooking }: LocationProps) {
               <p className="text-[10px] uppercase tracking-[0.22em] text-[#856363]">
                 Instagram oficial
               </p>
-              <p className="mt-2 font-display text-2xl text-[#292522]">
+              <p className="mt-2 break-words font-display text-xl text-[#292522] sm:text-2xl">
                 {CLINIC_INFO.instagramHandle}
               </p>
               <p className="mt-1 text-xs text-[#7B6C66]">

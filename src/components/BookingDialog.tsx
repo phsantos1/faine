@@ -182,7 +182,7 @@ export function BookingDialog({
               id="booking-procedure"
               value={procedureName}
               onChange={(e) => setProcedureName(e.target.value)}
-              className="mt-2 w-full border border-[#292522]/25 bg-white px-4 py-3 text-sm text-[#292522]"
+              className="mt-2 w-full border border-[#292522]/25 bg-white px-4 py-3 text-base text-[#292522] sm:text-sm"
             >
               <option value="Avaliação estética individual">
                 Avaliação estética individual (indicação personalizada)
@@ -244,7 +244,7 @@ export function BookingDialog({
                     min={todayIso}
                     value={specificDateIso}
                     onChange={(e) => setSpecificDateIso(e.target.value)}
-                    className="w-full border border-[#292522]/25 bg-white px-3.5 py-2.5 text-sm text-[#292522] tabular-nums"
+                    className="w-full border border-[#292522]/25 bg-white px-3.5 py-2.5 text-base text-[#292522] tabular-nums sm:text-sm"
                   />
                   {dateInvalid ? (
                     <p className="mt-1.5 text-xs text-[#856363]">
@@ -294,7 +294,7 @@ export function BookingDialog({
                   value={clientName}
                   onChange={(e) => setClientName(e.target.value)}
                   maxLength={60}
-                  className="w-full border border-[#292522]/25 bg-white px-3.5 py-2.5 text-sm text-[#292522] placeholder:text-[#7B6C66]"
+                  className="w-full border border-[#292522]/25 bg-white px-3.5 py-2.5 text-base text-[#292522] placeholder:text-[#7B6C66] sm:text-sm"
                 />
               </div>
             </div>
