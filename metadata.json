@@ -1,0 +1,6 @@
+{
+  "name": "Faine Clínica de Estética",
+  "description": "Estética facial, labial, corporal e rituais de bem-estar com atendimento individualizado em Formiga, Minas Gerais.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

@@ -1,0 +1,130 @@
+@import "tailwindcss";
+
+:root {
+  --bg-porcelain: #FAF8F5;
+  --bg-silk: #EEE4DD;
+  --bg-espresso: #292522;
+  --accent-faine: #B18F90;
+  --accent-dusty: #856363;
+  --accent-mocha: #59483D;
+  --text-primary: #292522;
+  --text-secondary: #59483D;
+  --text-muted: #7B6C66;
+  --border-hairline: rgba(41, 37, 34, 0.12);
+  --border-hairline-strong: rgba(41, 37, 34, 0.24);
+  --border-light: rgba(250, 248, 245, 0.2);
+
+  --font-display: "Cormorant Garamond", Georgia, serif;
+  --font-body: "Manrope", system-ui, -apple-system, sans-serif;
+}
+
+@layer base {
+  html {
+    background-color: var(--bg-porcelain);
+    color: var(--text-primary);
+    font-family: var(--font-body);
+    scroll-behavior: smooth;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+    text-rendering: optimizeLegibility;
+  }
+
+  body {
+    margin: 0;
+    background-color: var(--bg-porcelain);
+    color: var(--text-primary);
+    overflow-x: clip;
+    line-height: 1.65;
+  }
+
+  h1, h2, h3, .font-display {
+    font-family: var(--font-display);
+    font-feature-settings: "liga" 1, "kern" 1;
+  }
+
+  ::selection {
+    background-color: rgba(177, 143, 144, 0.3);
+    color: var(--text-primary);
+  }
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+.eyebrow-editorial {
+  font-family: var(--font-body);
+  font-size: 0.6875rem;
+  font-weight: 500;
+  letter-spacing: 0.26em;
+  text-transform: uppercase;
+}
+
+.drop-cap-editorial::first-letter {
+  float: left;
+  font-family: var(--font-display);
+  font-size: 3.6rem;
+  line-height: 0.82;
+  padding-top: 0.18rem;
+  padding-right: 0.65rem;
+  color: var(--accent-dusty);
+  font-weight: 400;
+}
+
+.btn-editorial {
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.65rem;
+  font-family: var(--font-body);
+  font-size: 0.72rem;
+  font-weight: 500;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+  white-space: nowrap;
+  transition:
+    background-color 320ms cubic-bezier(0.22, 1, 0.36, 1),
+    color 320ms cubic-bezier(0.22, 1, 0.36, 1),
+    border-color 320ms cubic-bezier(0.22, 1, 0.36, 1),
+    transform 320ms cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.btn-editorial:focus-visible,
+button:focus-visible,
+a:focus-visible,
+input:focus-visible,
+select:focus-visible {
+  outline: 2px solid var(--accent-dusty);
+  outline-offset: 3px;
+}
+
+.no-scrollbar {
+  scrollbar-width: none;
+  -ms-overflow-style: none;
+}
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+
+@keyframes slowBreathe {
+  0%, 100% {
+    transform: scale(1.01) translate3d(0, 0, 0);
+  }
+  50% {
+    transform: scale(1.045) translate3d(-0.4%, -0.35%, 0);
+  }
+}
+
+.hero-still-breathe {
+  animation: slowBreathe 20s ease-in-out infinite;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  .hero-still-breathe {
+    animation: none;
+  }
+}
