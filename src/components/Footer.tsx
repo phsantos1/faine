@@ -147,43 +147,48 @@ export function Footer({
           </div>
         </div>
 
-        {/* Utility / Demo Mode notice & local Hero video loader */}
-        <div className="mt-10 flex flex-col justify-between gap-4 border-t border-[#292522]/10 pt-6 text-[11px] text-[#7B6C66] lg:flex-row lg:items-center">
-          {APP_CONFIG.demoMode ? (
+        {/* Utility / Demo Mode notice or clean public clinic footer bar */}
+        {APP_CONFIG.demoMode ? (
+          <div className="mt-10 flex flex-col justify-between gap-4 border-t border-[#292522]/10 pt-6 text-[11px] text-[#7B6C66] lg:flex-row lg:items-center">
             <p>
               Modo demonstração editorial ativo: o fluxo de agendamento gera e
               copia a mensagem estruturada sem envio automático à clínica.
             </p>
-          ) : (
-            <span />
-          )}
 
-          <div className="flex flex-wrap items-center gap-4">
-            <label className="inline-flex cursor-pointer items-center gap-2 rounded-full border border-[#292522]/20 px-3.5 py-1.5 text-[10px] uppercase tracking-[0.14em] text-[#59483D] transition-colors hover:border-[#292522] hover:text-[#292522]">
-              <Upload className="h-3 w-3" />
-              <span>
-                {hasCustomHeroVideo
-                  ? 'Trocar vídeo do hero'
-                  : 'Testar vídeo no hero (MP4/WebM)'}
-              </span>
-              <input
-                type="file"
-                accept="video/mp4,video/webm"
-                onChange={handleFileChange}
-                className="sr-only"
-              />
-            </label>
-            {hasCustomHeroVideo ? (
-              <button
-                type="button"
-                onClick={() => onUploadHeroVideo(null)}
-                className="cursor-pointer text-[10px] uppercase tracking-[0.14em] text-[#856363] underline underline-offset-4 hover:text-[#292522]"
-              >
-                Restaurar capa editorial
-              </button>
-            ) : null}
+            <div className="flex flex-wrap items-center gap-4">
+              <label className="inline-flex cursor-pointer items-center gap-2 rounded-full border border-[#292522]/20 px-3.5 py-1.5 text-[10px] uppercase tracking-[0.14em] text-[#59483D] transition-colors hover:border-[#292522] hover:text-[#292522]">
+                <Upload className="h-3 w-3" />
+                <span>
+                  {hasCustomHeroVideo
+                    ? 'Trocar vídeo do hero'
+                    : 'Testar vídeo no hero (MP4/WebM)'}
+                </span>
+                <input
+                  type="file"
+                  accept="video/mp4,video/webm"
+                  onChange={handleFileChange}
+                  className="sr-only"
+                />
+              </label>
+              {hasCustomHeroVideo ? (
+                <button
+                  type="button"
+                  onClick={() => onUploadHeroVideo(null)}
+                  className="cursor-pointer text-[10px] uppercase tracking-[0.14em] text-[#856363] underline underline-offset-4 hover:text-[#292522]"
+                >
+                  Restaurar capa editorial
+                </button>
+              ) : null}
+            </div>
           </div>
-        </div>
+        ) : (
+          <div className="mt-10 flex flex-col justify-between gap-2 border-t border-[#292522]/10 pt-6 text-[11px] text-[#7B6C66] sm:flex-row sm:items-center">
+            <p>
+              {CLINIC_INFO.addressLine1} · {CLINIC_INFO.addressLine2}
+            </p>
+            <p>Atendimento individualizado com horário reservado.</p>
+          </div>
+        )}
       </div>
     </footer>
   );

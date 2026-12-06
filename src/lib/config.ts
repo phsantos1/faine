@@ -1,5 +1,5 @@
 export const APP_CONFIG = {
-  demoMode: true,
+  demoMode: false as boolean,
   whatsappNumber: '5537998404045',
   whatsappDisplay: '(37) 99840-4045',
   instagramHandle: '@faineclinicaestetica',
